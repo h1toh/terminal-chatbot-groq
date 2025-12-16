@@ -57,9 +57,3 @@ Uso
 Boas práticas
 - Nunca comite o arquivo `.env` com chaves reais em repositórios públicos.
 - Use variáveis de ambiente seguras em produção (secret manager, variáveis CI/CD, etc.).
-
-Dúvidas e contribuições
-- Se quiser, posso gerar um `requirements.txt` com as dependências detectadas ou atualizar o `main.py` para exemplificar o carregamento do `.env`.
-
----
-Arquivo: [readme.md](readme.md)
